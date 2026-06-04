@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Editor</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">
+      <i class="ti ti-pencil"></i>
+    </div>
+    <div class="header-text">
+      <h1>Document Editor</h1>
+      <p>Write and manage your content</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <label>Document Title</label>
+    <input type="text" id="titleInput" placeholder="Enter document title...">
+  </div>
+
+  <div class="section">
+    <label>Document Content</label>
+    <textarea id="contentInput" placeholder="Write your document here..."></textarea>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-save" onclick="saveDoc()">
+      <i class="ti ti-device-floppy"></i> Save Document
+    </button>
+    <button class="btn-clear" onclick="clearEditor()">
+      <i class="ti ti-x"></i> Clear
+    </button>
+  </div>
+
+  <div class="btn-row">
+    <button class="btn-improve" onclick="improveWriting()">
+      <i class="ti ti-sparkles"></i> Improve Writing
+    </button>
+    <button class="btn-summarize" onclick="summarizeDoc()">
+      <i class="ti ti-list"></i> Summarize
+    </button>
+  </div>
+
+  <div id="aiOutput" class="ai-output">
+    <div class="ai-label" id="aiLabel">AI Output</div>
+    <div id="aiText"></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="saved-header">
+    <div class="folder-icon">
+      <i class="ti ti-folder"></i>
+    </div>
+    <div class="saved-header-text">
+      <h2>Saved Documents <span class="badge" id="countBadge">0</span></h2>
+      <p>Your document library</p>
+    </div>
+  </div>
+
+  <div id="docList"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
